@@ -4,239 +4,129 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>UPS - Shipment Updates</title>
+<title>Shipment Update</title>
 
 <style>
 * {
     box-sizing: border-box;
-    margin: 0;
-    padding: 0;
 }
 
 body {
-    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px 15px;
     background: #f4f4f4;
+    font-family: Arial, sans-serif;
     color: #333;
 }
 
-header {
+.container {
+    max-width: 580px;
+    margin: auto;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0,0,0,.08);
+}
+
+.header {
     background: #351c15;
-    padding: 22px 8%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    padding: 28px;
+    text-align: center;
 }
 
 .logo {
-    color: #ffcc00;
-    font-size: 30px;
+    color: #f5b900;
+    font-size: 34px;
     font-weight: bold;
-    letter-spacing: 2px;
+    letter-spacing: 3px;
 }
 
-.header-text {
-    color: white;
-    font-size: 14px;
+.notice {
+    padding: 40px 30px;
+    text-align: center;
 }
 
-.container {
-    max-width: 900px;
-    margin: 45px auto;
-    padding: 20px;
-}
-
-.card {
-    background: white;
-    padding: 35px;
-    border-radius: 8px;
-    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+.tag {
+    display: inline-block;
+    background: #fff4d6;
+    color: #88620b;
+    padding: 9px 16px;
+    font-size: 12px;
+    border-radius: 4px;
+    margin-bottom: 20px;
 }
 
 h1 {
-    font-size: 27px;
-    margin-bottom: 12px;
     color: #351c15;
+    font-size: 25px;
+    line-height: 1.4;
 }
 
-.subtitle {
-    color: #777;
-    margin-bottom: 30px;
-    line-height: 1.6;
+.description {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-top: 18px;
 }
 
-.tracking {
-    background: #f7f7f7;
+.details {
+    background: #f8f8f8;
+    border-left: 4px solid #e6aa00;
     padding: 20px;
-    border-left: 4px solid #ffcc00;
-    margin-bottom: 25px;
-}
-
-.tracking small {
-    color: #777;
-}
-
-.tracking h2 {
-    margin-top: 8px;
-    font-size: 21px;
-}
-
-.status {
-    background: #fff9e5;
-    border: 1px solid #f0dfaa;
-    padding: 20px;
-    border-radius: 5px;
-    margin-bottom: 30px;
-}
-
-.status h3 {
-    color: #725200;
-    margin-bottom: 8px;
-}
-
-.status p {
-    color: #555;
-    line-height: 1.6;
-}
-
-.section-title {
-    margin-bottom: 25px;
-    color: #351c15;
-}
-
-.timeline {
-    border-left: 3px solid #ddd;
-    margin-left: 10px;
-    padding-left: 25px;
-}
-
-.event {
-    position: relative;
-    margin-bottom: 30px;
-}
-
-.event::before {
-    content: "";
-    position: absolute;
-    left: -34px;
-    top: 3px;
-    width: 15px;
-    height: 15px;
-    border-radius: 50%;
-    background: #aaa;
-}
-
-.event.completed::before {
-    background: #4b8b50;
-}
-
-.event.current::before {
-    background: #ffbd00;
-    box-shadow: 0 0 0 5px #fff3cc;
-}
-
-.event h4 {
-    font-size: 16px;
-    margin-bottom: 7px;
-}
-
-.event p {
-    color: #777;
+    text-align: left;
+    margin-top: 28px;
     font-size: 14px;
-    line-height: 1.5;
+    color: #555;
+    line-height: 1.8;
 }
 
-footer {
+.footer {
+    background: #f2f2f2;
+    padding: 20px;
     text-align: center;
-    padding: 25px;
-    color: #888;
     font-size: 12px;
-}
-
-@media(max-width:600px) {
-    .container {
-        margin: 20px auto;
-    }
-
-    .card {
-        padding: 22px;
-    }
-
-    header {
-        padding: 20px;
-    }
+    color: #888;
 }
 </style>
 </head>
 
 <body>
 
-<header>
-    <div class="logo">UPS</div>
-    <div class="header-text">Shipment Information</div>
-</header>
-
 <div class="container">
-<div class="card">
 
-<h1>Shipment Updates</h1>
-
-<p class="subtitle">
-View the latest information and tracking progress for your shipment.
-</p>
-
-<div class="tracking">
-    <small>TRACKING NUMBER</small>
-    <h2>1Z 999 AA1 2345 6784</h2>
-</div>
-
-<div class="status">
-    <h3>Shipment Update</h3>
-    <p>
-        Your shipment information has been updated.
-        Please review the latest tracking activity below.
-    </p>
-</div>
-
-<h3 class="section-title">Shipment Progress</h3>
-
-<div class="timeline">
-
-    <div class="event completed">
-        <h4>Shipment Information Received</h4>
-        <p>Shipment details have been received.</p>
-        <p>December 24, 2026</p>
+    <div class="header">
+        <div class="logo">UPS</div>
     </div>
 
-    <div class="event completed">
-        <h4>Package Processed</h4>
-        <p>Your package has been processed at the facility.</p>
-        <p>December 25, 2026</p>
+    <div class="notice">
+
+        <div class="tag">SHIPMENT UPDATE</div>
+
+        <h1>New Updates Are Available for Your Order</h1>
+
+        <p class="description">
+            There are new updates regarding your shipment.
+            Please review the latest information through
+            the official UPS tracking channels.
+        </p>
+
+        <div class="details">
+            <strong>Shipment Status</strong><br>
+            A new update is available for review.
+        </div>
+
+        <p class="description">
+            Thank you for your attention.
+        </p>
+
     </div>
 
-    <div class="event current">
-        <h4>In Transit</h4>
-        <p>Your shipment is currently moving through the delivery network.</p>
-        <p>December 27, 2026</p>
-    </div>
-
-    <div class="event">
-        <h4>Out for Delivery</h4>
-        <p>Your package will be prepared for final delivery.</p>
-    </div>
-
-    <div class="event">
-        <h4>Delivered</h4>
-        <p>Your shipment will be marked as delivered once received.</p>
+    <div class="footer">
+        Independent demonstration template.
+        Not an official UPS communication.
     </div>
 
 </div>
-</div>
-</div>
 
-<footer>
-    Shipment tracking demonstration page.
-</footer>
-
-</body>
 </body>
 </html>
